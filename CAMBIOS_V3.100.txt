@@ -1,0 +1,1 @@
+V3.100: Correccion de GOTO CERO. Secuencia: eleva Z a +5 mm si se encuentra por debajo, retorna X/Y a cero y finalmente baja Z hasta Z0. Cambio limitado a esta funcion.
